@@ -1,0 +1,1791 @@
+{
+  "project": "After the Rain — 雨后小镇",
+  "generatedAt": "2026-12-26T15:47:28.212Z",
+  "sourceAttribution": "3D assets from Poly Haven (https://polyhaven.com), free and CC0 thanks to donations: https://polyhaven.com/support-us",
+  "counts": {
+    "hdris": 2,
+    "textures": 21,
+    "models": 36
+  },
+  "hdris": [
+    {
+      "id": "belfast_sunset_puresky",
+      "name": "Belfast Sunset (Pure Sky)",
+      "type": "hdri",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/belfast_sunset_puresky",
+      "license": "CC0 1.0",
+      "authors": [
+        "Greg Zaal",
+        "Dimitrios Savva",
+        "Jarod Guest"
+      ],
+      "resolution": "2K",
+      "role": "After-rain sunset sky dome & primary IBL environment",
+      "usageLocations": [
+        "Global Skybox (Dusk)",
+        "Global PBR Reflections",
+        "Wet Puddle & River Specular"
+      ],
+      "preview": "assets/previews/belfast_sunset_puresky.png",
+      "file": "assets/hdri/belfast_sunset_puresky_2k.hdr",
+      "fileSizeBytes": 4563204
+    },
+    {
+      "id": "kloofendal_overcast_puresky",
+      "name": "Kloofendal Overcast (Pure Sky)",
+      "type": "hdri",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/kloofendal_overcast_puresky",
+      "license": "CC0 1.0",
+      "authors": [
+        "Greg Zaal"
+      ],
+      "resolution": "2K",
+      "role": "Overcast European daylight sky & IBL (Day/Dusk toggle)",
+      "usageLocations": [
+        "Global Skybox (Day Mode - Key 9)",
+        "Daytime Diffuse IBL"
+      ],
+      "preview": "assets/previews/kloofendal_overcast_puresky.png",
+      "file": "assets/hdri/kloofendal_overcast_puresky_2k.hdr",
+      "fileSizeBytes": 4335717
+    }
+  ],
+  "textures": [
+    {
+      "id": "cobblestone_01",
+      "name": "Cobblestone 01",
+      "type": "texture",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/cobblestone_01",
+      "license": "CC0 1.0",
+      "authors": [
+        "Rob Tuytel"
+      ],
+      "categories": [
+        "floor",
+        "man made",
+        "outdoor",
+        "dirty",
+        "cobblestone"
+      ],
+      "resolution": "2K",
+      "realWorldDimensionsMm": [
+        2400.0000953674316,
+        2400.0000953674316
+      ],
+      "role": "Wet street cobblestone pavement",
+      "usageLocations": [
+        "Town Entrance Road",
+        "Narrow Alleys",
+        "Bridge Approaches"
+      ],
+      "preview": "assets/previews/cobblestone_01.png",
+      "maps": {
+        "diffuse": "assets/textures/cobblestone_01/diffuse.jpg",
+        "normal": "assets/textures/cobblestone_01/normal.jpg",
+        "arm": "assets/textures/cobblestone_01/arm.jpg",
+        "displacement": "assets/textures/cobblestone_01/displacement.jpg"
+      },
+      "fileSizeBytes": 4716447
+    },
+    {
+      "id": "cobblestone_large_01",
+      "name": "Cobblestone Large 01",
+      "type": "texture",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/cobblestone_large_01",
+      "license": "CC0 1.0",
+      "authors": [
+        "Rob Tuytel"
+      ],
+      "categories": [
+        "floor",
+        "outdoor",
+        "man made",
+        "road",
+        "cobblestone"
+      ],
+      "resolution": "2K",
+      "realWorldDimensionsMm": [
+        4000,
+        4000
+      ],
+      "role": "Irregular mossy plaza flagstones",
+      "usageLocations": [
+        "Central Square",
+        "Tavern Courtyard",
+        "Overlook Terrace"
+      ],
+      "preview": "assets/previews/cobblestone_large_01.png",
+      "maps": {
+        "diffuse": "assets/textures/cobblestone_large_01/diffuse.jpg",
+        "normal": "assets/textures/cobblestone_large_01/normal.jpg",
+        "arm": "assets/textures/cobblestone_large_01/arm.jpg",
+        "displacement": "assets/textures/cobblestone_large_01/displacement.jpg"
+      },
+      "fileSizeBytes": 7969539
+    },
+    {
+      "id": "castle_wall_varriation",
+      "name": "Castle Wall Variation",
+      "type": "texture",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/castle_wall_varriation",
+      "license": "CC0 1.0",
+      "authors": [
+        "Rob Tuytel"
+      ],
+      "categories": [
+        "rock",
+        "wall",
+        "outdoor",
+        "clean",
+        "man made"
+      ],
+      "resolution": "2K",
+      "realWorldDimensionsMm": [
+        2000,
+        2000
+      ],
+      "role": "Medieval rough stone masonry",
+      "usageLocations": [
+        "Entrance Archway",
+        "Stone Bridge",
+        "Building Foundations",
+        "Retaining Walls"
+      ],
+      "preview": "assets/previews/castle_wall_varriation.png",
+      "maps": {
+        "diffuse": "assets/textures/castle_wall_varriation/diffuse.jpg",
+        "normal": "assets/textures/castle_wall_varriation/normal.jpg",
+        "arm": "assets/textures/castle_wall_varriation/arm.jpg"
+      },
+      "fileSizeBytes": 6846068
+    },
+    {
+      "id": "old_stone_wall",
+      "name": "Old Stone Wall",
+      "type": "texture",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/old_stone_wall",
+      "license": "CC0 1.0",
+      "authors": [
+        "Charlotte Baglioni"
+      ],
+      "categories": [
+        "wall",
+        "outdoor"
+      ],
+      "resolution": "2K",
+      "realWorldDimensionsMm": [
+        2000,
+        2000
+      ],
+      "role": "Aged village stonework",
+      "usageLocations": [
+        "Central Square Well",
+        "Stone Steps",
+        "Tavern Fireplace",
+        "Alley Garden Walls"
+      ],
+      "preview": "assets/previews/old_stone_wall.png",
+      "maps": {
+        "diffuse": "assets/textures/old_stone_wall/diffuse.jpg",
+        "normal": "assets/textures/old_stone_wall/normal.jpg",
+        "arm": "assets/textures/old_stone_wall/arm.jpg"
+      },
+      "fileSizeBytes": 9869910
+    },
+    {
+      "id": "weathered_planks",
+      "name": "Weathered Planks",
+      "type": "texture",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/weathered_planks",
+      "license": "CC0 1.0",
+      "authors": [
+        "Dario Barresi",
+        "Dimitrios Savva"
+      ],
+      "categories": [
+        "outdoor",
+        "wood",
+        "man made",
+        "wall",
+        "floor"
+      ],
+      "resolution": "2K",
+      "realWorldDimensionsMm": [
+        2000,
+        2000
+      ],
+      "role": "Weathered timber cladding & planks",
+      "usageLocations": [
+        "Market Stalls",
+        "Signposts",
+        "Roof Eaves",
+        "Tavern Bar & Shutters"
+      ],
+      "preview": "assets/previews/weathered_planks.png",
+      "maps": {
+        "diffuse": "assets/textures/weathered_planks/diffuse.jpg",
+        "normal": "assets/textures/weathered_planks/normal.jpg",
+        "arm": "assets/textures/weathered_planks/arm.jpg"
+      },
+      "fileSizeBytes": 7866844
+    },
+    {
+      "id": "dark_wooden_planks",
+      "name": "Dark Wooden Planks",
+      "type": "texture",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/dark_wooden_planks",
+      "license": "CC0 1.0",
+      "authors": [
+        "Amal Kumar"
+      ],
+      "categories": [
+        "floor",
+        "man made",
+        "indoor",
+        "wood",
+        "raw wood"
+      ],
+      "resolution": "2K",
+      "realWorldDimensionsMm": [
+        2000,
+        2000
+      ],
+      "role": "Dark structural oak beams",
+      "usageLocations": [
+        "Half-Timber Frames",
+        "Tavern Ceiling Rafters",
+        "Window & Door Frames"
+      ],
+      "preview": "assets/previews/dark_wooden_planks.png",
+      "maps": {
+        "diffuse": "assets/textures/dark_wooden_planks/diffuse.jpg",
+        "normal": "assets/textures/dark_wooden_planks/normal.jpg",
+        "arm": "assets/textures/dark_wooden_planks/arm.jpg"
+      },
+      "fileSizeBytes": 8986616
+    },
+    {
+      "id": "medieval_red_brick",
+      "name": "Medieval Red Brick",
+      "type": "texture",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/medieval_red_brick",
+      "license": "CC0 1.0",
+      "authors": [
+        "Rob Tuytel"
+      ],
+      "categories": [
+        "wall",
+        "brick",
+        "man made"
+      ],
+      "resolution": "2K",
+      "realWorldDimensionsMm": [
+        2000,
+        2000
+      ],
+      "role": "Aged red masonry brick",
+      "usageLocations": [
+        "Chimneys",
+        "Alley Boundary Walls",
+        "Tavern Hearth Back"
+      ],
+      "preview": "assets/previews/medieval_red_brick.png",
+      "maps": {
+        "diffuse": "assets/textures/medieval_red_brick/diffuse.jpg",
+        "normal": "assets/textures/medieval_red_brick/normal.jpg",
+        "arm": "assets/textures/medieval_red_brick/arm.jpg"
+      },
+      "fileSizeBytes": 10900034
+    },
+    {
+      "id": "mixed_brick_wall",
+      "name": "Mixed Brick Wall",
+      "type": "texture",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/mixed_brick_wall",
+      "license": "CC0 1.0",
+      "authors": [
+        "Dimitrios Savva"
+      ],
+      "categories": [
+        "wall",
+        "brick"
+      ],
+      "resolution": "2K",
+      "realWorldDimensionsMm": [
+        1700.0000476837158,
+        1700.0000476837158
+      ],
+      "role": "Weathered mixed brick & stone wall",
+      "usageLocations": [
+        "Lower Cottage Facades",
+        "Alley Retaining Structures"
+      ],
+      "preview": "assets/previews/mixed_brick_wall.png",
+      "maps": {
+        "diffuse": "assets/textures/mixed_brick_wall/diffuse.jpg",
+        "normal": "assets/textures/mixed_brick_wall/normal.jpg",
+        "arm": "assets/textures/mixed_brick_wall/arm.jpg"
+      },
+      "fileSizeBytes": 11236710
+    },
+    {
+      "id": "medieval_wall_01",
+      "name": "Medieval Wall 01",
+      "type": "texture",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/medieval_wall_01",
+      "license": "CC0 1.0",
+      "authors": [
+        "Rob Tuytel"
+      ],
+      "categories": [
+        "plaster-concrete",
+        "wall",
+        "man made",
+        "outdoor",
+        "indoor",
+        "dirty"
+      ],
+      "resolution": "2K",
+      "realWorldDimensionsMm": [
+        2000,
+        2000
+      ],
+      "role": "Rough historic lime plaster",
+      "usageLocations": [
+        "Upper Stories of Half-Timber Houses",
+        "Tavern Exterior & Interior Walls"
+      ],
+      "preview": "assets/previews/medieval_wall_01.png",
+      "maps": {
+        "diffuse": "assets/textures/medieval_wall_01/diffuse.jpg",
+        "normal": "assets/textures/medieval_wall_01/normal.jpg",
+        "arm": "assets/textures/medieval_wall_01/arm.jpg"
+      },
+      "fileSizeBytes": 5479425
+    },
+    {
+      "id": "painted_plaster_wall",
+      "name": "Painted Plaster Wall",
+      "type": "texture",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/painted_plaster_wall",
+      "license": "CC0 1.0",
+      "authors": [
+        "Amal Kumar"
+      ],
+      "categories": [
+        "wall",
+        "plaster-concrete",
+        "outdoor"
+      ],
+      "resolution": "2K",
+      "realWorldDimensionsMm": [
+        2000,
+        2000
+      ],
+      "role": "Aged warm-grey plaster stucco",
+      "usageLocations": [
+        "Secondary Cottage Upper Walls",
+        "Gable Facades"
+      ],
+      "preview": "assets/previews/painted_plaster_wall.png",
+      "maps": {
+        "diffuse": "assets/textures/painted_plaster_wall/diffuse.jpg",
+        "normal": "assets/textures/painted_plaster_wall/normal.jpg",
+        "arm": "assets/textures/painted_plaster_wall/arm.jpg"
+      },
+      "fileSizeBytes": 9341235
+    },
+    {
+      "id": "ceramic_roof_01",
+      "name": "Ceramic Roof 01",
+      "type": "texture",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/ceramic_roof_01",
+      "license": "CC0 1.0",
+      "authors": [
+        "Rob Tuytel"
+      ],
+      "categories": [
+        "roofing",
+        "outdoor",
+        "man made",
+        "dirty"
+      ],
+      "resolution": "2K",
+      "realWorldDimensionsMm": [
+        3500.000238418579,
+        3500.000238418579
+      ],
+      "role": "Mossy weathered medieval clay roof tiles",
+      "usageLocations": [
+        "Tavern Roof",
+        "Central Square Buildings"
+      ],
+      "preview": "assets/previews/ceramic_roof_01.png",
+      "maps": {
+        "diffuse": "assets/textures/ceramic_roof_01/diffuse.jpg",
+        "normal": "assets/textures/ceramic_roof_01/normal.jpg",
+        "arm": "assets/textures/ceramic_roof_01/arm.jpg"
+      },
+      "fileSizeBytes": 4661001
+    },
+    {
+      "id": "clay_roof_tiles_02",
+      "name": "Clay Roof Tiles 02",
+      "type": "texture",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/clay_roof_tiles_02",
+      "license": "CC0 1.0",
+      "authors": [
+        "Amal Kumar"
+      ],
+      "categories": [
+        "man made",
+        "roofing",
+        "outdoor"
+      ],
+      "resolution": "2K",
+      "realWorldDimensionsMm": [
+        2500,
+        2500
+      ],
+      "role": "Terracotta barrel roof tiles",
+      "usageLocations": [
+        "Alley Cottages",
+        "Entrance Gatehouse Roof"
+      ],
+      "preview": "assets/previews/clay_roof_tiles_02.png",
+      "maps": {
+        "diffuse": "assets/textures/clay_roof_tiles_02/diffuse.jpg",
+        "normal": "assets/textures/clay_roof_tiles_02/normal.jpg",
+        "arm": "assets/textures/clay_roof_tiles_02/arm.jpg"
+      },
+      "fileSizeBytes": 9000872
+    },
+    {
+      "id": "roof_slates_02",
+      "name": "Roof Slates 02",
+      "type": "texture",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/roof_slates_02",
+      "license": "CC0 1.0",
+      "authors": [
+        "Rob Tuytel"
+      ],
+      "categories": [
+        "roofing",
+        "man made",
+        "outdoor"
+      ],
+      "resolution": "2K",
+      "realWorldDimensionsMm": [
+        3000,
+        3000
+      ],
+      "role": "Weathered European slate roof shingles",
+      "usageLocations": [
+        "Townhouses",
+        "Well Canopy Roof",
+        "Hillside Cottage"
+      ],
+      "preview": "assets/previews/roof_slates_02.png",
+      "maps": {
+        "diffuse": "assets/textures/roof_slates_02/diffuse.jpg",
+        "normal": "assets/textures/roof_slates_02/normal.jpg",
+        "arm": "assets/textures/roof_slates_02/arm.jpg"
+      },
+      "fileSizeBytes": 5546206
+    },
+    {
+      "id": "rust_coarse_01",
+      "name": "Rust Coarse 01",
+      "type": "texture",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/rust_coarse_01",
+      "license": "CC0 1.0",
+      "authors": [
+        "Dimitrios Savva",
+        "Rico Cilliers"
+      ],
+      "categories": [
+        "metal",
+        "outdoor",
+        "man made",
+        "dirty",
+        "wall"
+      ],
+      "resolution": "2K",
+      "realWorldDimensionsMm": [
+        2199.9998092651367,
+        2200.000286102295
+      ],
+      "role": "Corroded wrought iron & rusty metal",
+      "usageLocations": [
+        "Lantern Brackets",
+        "Door Hinges",
+        "Well Crank & Chain",
+        "Roof Finials"
+      ],
+      "preview": "assets/previews/rust_coarse_01.png",
+      "maps": {
+        "diffuse": "assets/textures/rust_coarse_01/diffuse.jpg",
+        "normal": "assets/textures/rust_coarse_01/normal.jpg",
+        "arm": "assets/textures/rust_coarse_01/arm.jpg"
+      },
+      "fileSizeBytes": 10732611
+    },
+    {
+      "id": "mud_forest",
+      "name": "Mud Forest",
+      "type": "texture",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/mud_forest",
+      "license": "CC0 1.0",
+      "authors": [
+        "eye-candy.xyz"
+      ],
+      "categories": [
+        "outdoor",
+        "floor",
+        "natural",
+        "dirty"
+      ],
+      "resolution": "2K",
+      "realWorldDimensionsMm": [
+        2349.9999046325684,
+        2349.9999046325684
+      ],
+      "role": "Wet muddy forest earth",
+      "usageLocations": [
+        "Riverbanks",
+        "Roadside Verge",
+        "Hillside Damp Soil"
+      ],
+      "preview": "assets/previews/mud_forest.png",
+      "maps": {
+        "diffuse": "assets/textures/mud_forest/diffuse.jpg",
+        "normal": "assets/textures/mud_forest/normal.jpg",
+        "arm": "assets/textures/mud_forest/arm.jpg"
+      },
+      "fileSizeBytes": 12919415
+    },
+    {
+      "id": "mossy_rock",
+      "name": "Mossy Rock",
+      "type": "texture",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/mossy_rock",
+      "license": "CC0 1.0",
+      "authors": [
+        "Rob Tuytel"
+      ],
+      "categories": [
+        "rock",
+        "natural",
+        "outdoor",
+        "terrain"
+      ],
+      "resolution": "2K",
+      "realWorldDimensionsMm": [
+        3000,
+        3000
+      ],
+      "role": "Moss-draped damp stone",
+      "usageLocations": [
+        "Building Damp Bases",
+        "Bridge Piers",
+        "River Embankment"
+      ],
+      "preview": "assets/previews/mossy_rock.png",
+      "maps": {
+        "diffuse": "assets/textures/mossy_rock/diffuse.jpg",
+        "normal": "assets/textures/mossy_rock/normal.jpg",
+        "arm": "assets/textures/mossy_rock/arm.jpg"
+      },
+      "fileSizeBytes": 12368338
+    },
+    {
+      "id": "forrest_ground_01",
+      "name": "Forest Ground 01",
+      "type": "texture",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/forrest_ground_01",
+      "license": "CC0 1.0",
+      "authors": [
+        "Rob Tuytel"
+      ],
+      "categories": [
+        "terrain",
+        "outdoor",
+        "natural"
+      ],
+      "resolution": "2K",
+      "realWorldDimensionsMm": [
+        2000,
+        2000
+      ],
+      "role": "Damp meadow grass & moss ground",
+      "usageLocations": [
+        "Hillside Slopes",
+        "Village Outskirts",
+        "Overlook Clearing"
+      ],
+      "preview": "assets/previews/forrest_ground_01.png",
+      "maps": {
+        "diffuse": "assets/textures/forrest_ground_01/diffuse.jpg",
+        "normal": "assets/textures/forrest_ground_01/normal.jpg",
+        "arm": "assets/textures/forrest_ground_01/arm.jpg"
+      },
+      "fileSizeBytes": 9789472
+    },
+    {
+      "id": "dry_river_pebbles",
+      "name": "Dry River Pebbles",
+      "type": "texture",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/dry_river_pebbles",
+      "license": "CC0 1.0",
+      "authors": [
+        "Amal Kumar"
+      ],
+      "categories": [
+        "outdoor",
+        "natural",
+        "rock"
+      ],
+      "resolution": "2K",
+      "realWorldDimensionsMm": [
+        2000.9167194366455,
+        2000.917911529541
+      ],
+      "role": "Smooth river pebbles & gravel",
+      "usageLocations": [
+        "Riverbed",
+        "Stream Shore",
+        "Hillside Gravel Path"
+      ],
+      "preview": "assets/previews/dry_river_pebbles.png",
+      "maps": {
+        "diffuse": "assets/textures/dry_river_pebbles/diffuse.jpg",
+        "normal": "assets/textures/dry_river_pebbles/normal.jpg",
+        "arm": "assets/textures/dry_river_pebbles/arm.jpg"
+      },
+      "fileSizeBytes": 10250425
+    },
+    {
+      "id": "bark_willow_02",
+      "name": "Bark Willow 02",
+      "type": "texture",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/bark_willow_02",
+      "license": "CC0 1.0",
+      "authors": [
+        "Charlotte Baglioni"
+      ],
+      "categories": [
+        "outdoor",
+        "natural",
+        "wood",
+        "raw wood",
+        "bark"
+      ],
+      "resolution": "2K",
+      "realWorldDimensionsMm": [
+        2150.0000953674316,
+        2150.0000953674316
+      ],
+      "role": "Rough European tree bark",
+      "usageLocations": [
+        "Broadleaf Village Trees",
+        "Timber Fence Posts"
+      ],
+      "preview": "assets/previews/bark_willow_02.png",
+      "maps": {
+        "diffuse": "assets/textures/bark_willow_02/diffuse.jpg",
+        "normal": "assets/textures/bark_willow_02/normal.jpg",
+        "arm": "assets/textures/bark_willow_02/arm.jpg"
+      },
+      "fileSizeBytes": 12896954
+    },
+    {
+      "id": "old_wood_floor",
+      "name": "Old Wood Floor",
+      "type": "texture",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/old_wood_floor",
+      "license": "CC0 1.0",
+      "authors": [
+        "Guillaume Monsergent"
+      ],
+      "categories": [
+        "outdoor",
+        "man made",
+        "floor",
+        "wood",
+        "dirty"
+      ],
+      "resolution": "2K",
+      "realWorldDimensionsMm": [
+        3000,
+        3000
+      ],
+      "role": "Worn dark tavern floorboards",
+      "usageLocations": [
+        "Tavern Interior Floor",
+        "Market Stall Decks"
+      ],
+      "preview": "assets/previews/old_wood_floor.png",
+      "maps": {
+        "diffuse": "assets/textures/old_wood_floor/diffuse.jpg",
+        "normal": "assets/textures/old_wood_floor/normal.jpg",
+        "arm": "assets/textures/old_wood_floor/arm.jpg"
+      },
+      "fileSizeBytes": 8809656
+    },
+    {
+      "id": "rock_face_03",
+      "name": "Rock Face 03",
+      "type": "texture",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/rock_face_03",
+      "license": "CC0 1.0",
+      "authors": [
+        "Dario Barresi",
+        "Rico Cilliers"
+      ],
+      "categories": [
+        "natural",
+        "terrain",
+        "rock",
+        "outdoor",
+        "collection: verdant_trail"
+      ],
+      "resolution": "2K",
+      "realWorldDimensionsMm": [
+        2699.9995708465576,
+        2699.9995708465576
+      ],
+      "role": "Alpine cliff & gorge rock",
+      "usageLocations": [
+        "Hillside Cliff Outcrops",
+        "Distant Mountain Ridges",
+        "River Gorge Walls"
+      ],
+      "preview": "assets/previews/rock_face_03.png",
+      "maps": {
+        "diffuse": "assets/textures/rock_face_03/diffuse.jpg",
+        "normal": "assets/textures/rock_face_03/normal.jpg",
+        "arm": "assets/textures/rock_face_03/arm.jpg"
+      },
+      "fileSizeBytes": 11502701
+    }
+  ],
+  "models": [
+    {
+      "id": "wine_barrel_01",
+      "name": "Wine Barrel 01",
+      "type": "model",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/wine_barrel_01",
+      "license": "CC0 1.0",
+      "authors": [
+        "James Ray Cock"
+      ],
+      "categories": [
+        "containers"
+      ],
+      "resolution": "2K",
+      "sourcePolycount": 10820,
+      "role": "Oak wine barrel with iron hoops",
+      "usageLocations": [
+        "Central Square",
+        "Tavern Interior",
+        "Alley Corners"
+      ],
+      "preview": "assets/previews/wine_barrel_01.png",
+      "file": "assets/models/wine_barrel_01.glb",
+      "fileSizeBytes": 1996760,
+      "compression": "EXT_meshopt_compression + KHR_mesh_quantization"
+    },
+    {
+      "id": "wooden_crate_01",
+      "name": "Wooden Crate 01",
+      "type": "model",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/wooden_crate_01",
+      "license": "CC0 1.0",
+      "authors": [
+        "James Ray Cock"
+      ],
+      "categories": [
+        "containers",
+        "collection: smugglers_cove"
+      ],
+      "resolution": "2K",
+      "sourcePolycount": 6576,
+      "role": "Weathered merchant timber crate",
+      "usageLocations": [
+        "Market Stalls",
+        "Town Entrance",
+        "Alleys"
+      ],
+      "preview": "assets/previews/wooden_crate_01.png",
+      "file": "assets/models/wooden_crate_01.glb",
+      "fileSizeBytes": 8160892,
+      "compression": "EXT_meshopt_compression + KHR_mesh_quantization"
+    },
+    {
+      "id": "wooden_crate_02",
+      "name": "Wooden Crate 02",
+      "type": "model",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/wooden_crate_02",
+      "license": "CC0 1.0",
+      "authors": [
+        "James Ray Cock",
+        "Jurita Burger"
+      ],
+      "categories": [
+        "containers",
+        "props",
+        "collection: smugglers_cove"
+      ],
+      "resolution": "1K",
+      "sourcePolycount": 5176,
+      "role": "Rustic storage crate",
+      "usageLocations": [
+        "Market Stalls",
+        "Tavern Back",
+        "Alley Stacks"
+      ],
+      "preview": "assets/previews/wooden_crate_02.png",
+      "file": "assets/models/wooden_crate_02.glb",
+      "fileSizeBytes": 2137340,
+      "compression": "EXT_meshopt_compression + KHR_mesh_quantization"
+    },
+    {
+      "id": "painted_wooden_bench",
+      "name": "Painted Wooden Bench",
+      "type": "model",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/painted_wooden_bench",
+      "license": "CC0 1.0",
+      "authors": [
+        "Kirill Sannikov"
+      ],
+      "categories": [
+        "furniture",
+        "seating"
+      ],
+      "resolution": "2K",
+      "sourcePolycount": 630,
+      "role": "Rustic timber village bench",
+      "usageLocations": [
+        "Central Square",
+        "Riverbank",
+        "Hillside Overlook"
+      ],
+      "preview": "assets/previews/painted_wooden_bench.png",
+      "file": "assets/models/painted_wooden_bench.glb",
+      "fileSizeBytes": 7978288,
+      "compression": "EXT_meshopt_compression + KHR_mesh_quantization"
+    },
+    {
+      "id": "wooden_picnic_table",
+      "name": "Wooden Picnic Table",
+      "type": "model",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/wooden_picnic_table",
+      "license": "CC0 1.0",
+      "authors": [
+        "Ulan Cabanilla"
+      ],
+      "categories": [
+        "furniture",
+        "seating",
+        "table"
+      ],
+      "resolution": "2K",
+      "sourcePolycount": 10210,
+      "role": "Weathered outdoor timber table",
+      "usageLocations": [
+        "Tavern Patio",
+        "Central Square"
+      ],
+      "preview": "assets/previews/wooden_picnic_table.png",
+      "file": "assets/models/wooden_picnic_table.glb",
+      "fileSizeBytes": 17456140,
+      "compression": "EXT_meshopt_compression + KHR_mesh_quantization"
+    },
+    {
+      "id": "WoodenChair_01",
+      "name": "Wooden Chair 01",
+      "type": "model",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/WoodenChair_01",
+      "license": "CC0 1.0",
+      "authors": [
+        "Jake Mobley"
+      ],
+      "categories": [
+        "furniture",
+        "seating"
+      ],
+      "resolution": "2K",
+      "sourcePolycount": 19992,
+      "role": "Carved Gothic oak tavern chair",
+      "usageLocations": [
+        "Tavern Interior"
+      ],
+      "preview": "assets/previews/WoodenChair_01.png",
+      "file": "assets/models/WoodenChair_01.glb",
+      "fileSizeBytes": 1821028,
+      "compression": "EXT_meshopt_compression + KHR_mesh_quantization"
+    },
+    {
+      "id": "wooden_stool_01",
+      "name": "Wooden Stool 01",
+      "type": "model",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/wooden_stool_01",
+      "license": "CC0 1.0",
+      "authors": [
+        "Kuutti Siitonen"
+      ],
+      "categories": [
+        "seating",
+        "furniture",
+        "collection: the_shed"
+      ],
+      "resolution": "2K",
+      "sourcePolycount": 10946,
+      "role": "Worn three-legged wooden stool",
+      "usageLocations": [
+        "Tavern Bar & Tables",
+        "Market Stalls"
+      ],
+      "preview": "assets/previews/wooden_stool_01.png",
+      "file": "assets/models/wooden_stool_01.glb",
+      "fileSizeBytes": 2906244,
+      "compression": "EXT_meshopt_compression + KHR_mesh_quantization"
+    },
+    {
+      "id": "round_wooden_table_02",
+      "name": "Round Wooden Table 02",
+      "type": "model",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/round_wooden_table_02",
+      "license": "CC0 1.0",
+      "authors": [
+        "Ulan Cabanilla"
+      ],
+      "categories": [
+        "furniture",
+        "table"
+      ],
+      "resolution": "2K",
+      "sourcePolycount": 4254,
+      "role": "Round dark wood tavern table",
+      "usageLocations": [
+        "Tavern Interior"
+      ],
+      "preview": "assets/previews/round_wooden_table_02.png",
+      "file": "assets/models/round_wooden_table_02.glb",
+      "fileSizeBytes": 6671008,
+      "compression": "EXT_meshopt_compression + KHR_mesh_quantization"
+    },
+    {
+      "id": "GothicCabinet_01",
+      "name": "Gothic Cabinet 01",
+      "type": "model",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/GothicCabinet_01",
+      "license": "CC0 1.0",
+      "authors": [
+        "Kirill Sannikov"
+      ],
+      "categories": [
+        "furniture",
+        "shelves"
+      ],
+      "resolution": "2K",
+      "sourcePolycount": 12170,
+      "role": "Carved medieval oak cabinet",
+      "usageLocations": [
+        "Tavern Interior"
+      ],
+      "preview": "assets/previews/GothicCabinet_01.png",
+      "file": "assets/models/GothicCabinet_01.glb",
+      "fileSizeBytes": 1716892,
+      "compression": "EXT_meshopt_compression + KHR_mesh_quantization"
+    },
+    {
+      "id": "painted_wooden_shelves",
+      "name": "Painted Wooden Shelves",
+      "type": "model",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/painted_wooden_shelves",
+      "license": "CC0 1.0",
+      "authors": [
+        "Kirill Sannikov"
+      ],
+      "categories": [
+        "furniture",
+        "shelves"
+      ],
+      "resolution": "1K",
+      "sourcePolycount": 524,
+      "role": "Rustic timber shelf unit",
+      "usageLocations": [
+        "Tavern Bar Wall"
+      ],
+      "preview": "assets/previews/painted_wooden_shelves.png",
+      "file": "assets/models/painted_wooden_shelves.glb",
+      "fileSizeBytes": 2097268,
+      "compression": "EXT_meshopt_compression + KHR_mesh_quantization"
+    },
+    {
+      "id": "planter_box_01",
+      "name": "Planter Box 01",
+      "type": "model",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/planter_box_01",
+      "license": "CC0 1.0",
+      "authors": [
+        "James Ray Cock"
+      ],
+      "categories": [
+        "decorative",
+        "containers",
+        "potted plants",
+        "collection: the_shed"
+      ],
+      "resolution": "2K",
+      "sourcePolycount": 8094,
+      "role": "Weathered timber flower planter trough",
+      "usageLocations": [
+        "Central Square",
+        "Narrow Alleys",
+        "Tavern Porch"
+      ],
+      "preview": "assets/previews/planter_box_01.png",
+      "file": "assets/models/planter_box_01.glb",
+      "fileSizeBytes": 7782832,
+      "compression": "EXT_meshopt_compression + KHR_mesh_quantization"
+    },
+    {
+      "id": "planter_pot_clay",
+      "name": "Planter Pot Clay",
+      "type": "model",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/planter_pot_clay",
+      "license": "CC0 1.0",
+      "authors": [
+        "Amal Kumar"
+      ],
+      "categories": [
+        "containers",
+        "vases",
+        "collection: the_shed"
+      ],
+      "resolution": "1K",
+      "sourcePolycount": 3080,
+      "role": "Mossy terracotta flower pot",
+      "usageLocations": [
+        "House Steps",
+        "Alley Walls",
+        "Window Ledges"
+      ],
+      "preview": "assets/previews/planter_pot_clay.png",
+      "file": "assets/models/planter_pot_clay.glb",
+      "fileSizeBytes": 1749584,
+      "compression": "EXT_meshopt_compression + KHR_mesh_quantization"
+    },
+    {
+      "id": "ceramic_pot",
+      "name": "Ceramic Pot",
+      "type": "model",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/ceramic_pot",
+      "license": "CC0 1.0",
+      "authors": [
+        "Aron Łyczek"
+      ],
+      "categories": [
+        "containers",
+        "props",
+        "decorative",
+        "dishes",
+        "collection: project_lighthouse"
+      ],
+      "resolution": "1K",
+      "sourcePolycount": 3592,
+      "role": "Glazed earthenware cooking pot",
+      "usageLocations": [
+        "Market Stalls",
+        "Tavern Hearth",
+        "Alley Doorsteps"
+      ],
+      "preview": "assets/previews/ceramic_pot.png",
+      "file": "assets/models/ceramic_pot.glb",
+      "fileSizeBytes": 1588700,
+      "compression": "EXT_meshopt_compression + KHR_mesh_quantization"
+    },
+    {
+      "id": "rock_07",
+      "name": "Rock 07",
+      "type": "model",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/rock_07",
+      "license": "CC0 1.0",
+      "authors": [
+        "Jenelle van Heerden"
+      ],
+      "categories": [
+        "rocks",
+        "nature",
+        "collection: verdant_trail"
+      ],
+      "resolution": "2K",
+      "sourcePolycount": 27830,
+      "role": "Large mossy mountain boulder",
+      "usageLocations": [
+        "Riverbanks",
+        "Hillside Trail",
+        "Town Entrance"
+      ],
+      "preview": "assets/previews/rock_07.png",
+      "file": "assets/models/rock_07.glb",
+      "fileSizeBytes": 5877656,
+      "compression": "EXT_meshopt_compression + KHR_mesh_quantization"
+    },
+    {
+      "id": "rock_moss_set_01",
+      "name": "Rock Moss Set 01",
+      "type": "model",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/rock_moss_set_01",
+      "license": "CC0 1.0",
+      "authors": [
+        "Kless Gyzen"
+      ],
+      "categories": [
+        "rocks",
+        "nature",
+        "collection: pine_forest"
+      ],
+      "resolution": "2K",
+      "sourcePolycount": 63127,
+      "role": "Natural mossy boulder cluster",
+      "usageLocations": [
+        "River Embankment",
+        "Entrance Roadside",
+        "Overlook"
+      ],
+      "preview": "assets/previews/rock_moss_set_01.png",
+      "file": "assets/models/rock_moss_set_01.glb",
+      "fileSizeBytes": 1888140,
+      "compression": "EXT_meshopt_compression + KHR_mesh_quantization"
+    },
+    {
+      "id": "rock_moss_set_02",
+      "name": "Rock Moss Set 02",
+      "type": "model",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/rock_moss_set_02",
+      "license": "CC0 1.0",
+      "authors": [
+        "Kless Gyzen"
+      ],
+      "categories": [
+        "rocks",
+        "nature",
+        "collection: pine_forest"
+      ],
+      "resolution": "2K",
+      "sourcePolycount": 57647,
+      "role": "Wet grey river stones cluster",
+      "usageLocations": [
+        "Riverbed & Banks",
+        "Stone Bridge Base"
+      ],
+      "preview": "assets/previews/rock_moss_set_02.png",
+      "file": "assets/models/rock_moss_set_02.glb",
+      "fileSizeBytes": 2339452,
+      "compression": "EXT_meshopt_compression + KHR_mesh_quantization"
+    },
+    {
+      "id": "tree_stump_01",
+      "name": "Tree Stump 01",
+      "type": "model",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/tree_stump_01",
+      "license": "CC0 1.0",
+      "authors": [
+        "Rob Tuytel"
+      ],
+      "categories": [
+        "nature",
+        "plants",
+        "ground cover",
+        "trees",
+        "collection: pine_forest"
+      ],
+      "resolution": "2K",
+      "sourcePolycount": 41046,
+      "role": "Mossy woodland tree stump",
+      "usageLocations": [
+        "Woodcutter Corner",
+        "Hillside Path",
+        "Riverbank"
+      ],
+      "preview": "assets/previews/tree_stump_01.png",
+      "file": "assets/models/tree_stump_01.glb",
+      "fileSizeBytes": 10491572,
+      "compression": "EXT_meshopt_compression + KHR_mesh_quantization"
+    },
+    {
+      "id": "fir_sapling",
+      "name": "Fir Sapling",
+      "type": "model",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/fir_sapling",
+      "license": "CC0 1.0",
+      "authors": [
+        "Rob Tuytel",
+        "Rico Cilliers"
+      ],
+      "categories": [
+        "nature",
+        "plants",
+        "trees",
+        "collection: pine_forest"
+      ],
+      "resolution": "1K",
+      "sourcePolycount": 433021,
+      "role": "European mountain fir conifers",
+      "usageLocations": [
+        "Hillside Woods",
+        "Town Entrance",
+        "River Gorge"
+      ],
+      "preview": "assets/previews/fir_sapling.png",
+      "file": "assets/models/fir_sapling.glb",
+      "fileSizeBytes": 4586676,
+      "compression": "EXT_meshopt_compression + KHR_mesh_quantization"
+    },
+    {
+      "id": "shrub_04",
+      "name": "Shrub 04",
+      "type": "model",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/shrub_04",
+      "license": "CC0 1.0",
+      "authors": [
+        "Rico Cilliers"
+      ],
+      "categories": [
+        "nature",
+        "plants",
+        "ground cover",
+        "collection: verdant_trail"
+      ],
+      "resolution": "1K",
+      "sourcePolycount": 47813,
+      "role": "Leafy village hedgerow & riverbank shrubs",
+      "usageLocations": [
+        "Town Entrance",
+        "Riverbanks",
+        "Alley Gardens",
+        "Hillside"
+      ],
+      "preview": "assets/previews/shrub_04.png",
+      "file": "assets/models/shrub_04.glb",
+      "fileSizeBytes": 1230796,
+      "compression": "EXT_meshopt_compression + KHR_mesh_quantization"
+    },
+    {
+      "id": "shrub_sorrel_01",
+      "name": "Shrub Sorrel 01",
+      "type": "model",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/shrub_sorrel_01",
+      "license": "CC0 1.0",
+      "authors": [
+        "Rico Cilliers"
+      ],
+      "categories": [
+        "plants",
+        "flowers",
+        "nature",
+        "collection: smugglers_cove"
+      ],
+      "resolution": "1K",
+      "sourcePolycount": 3319,
+      "role": "Flowering woodland herb clusters",
+      "usageLocations": [
+        "Planter Boxes",
+        "Cottage Gardens",
+        "Stone Steps"
+      ],
+      "preview": "assets/previews/shrub_sorrel_01.png",
+      "file": "assets/models/shrub_sorrel_01.glb",
+      "fileSizeBytes": 1116968,
+      "compression": "EXT_meshopt_compression + KHR_mesh_quantization"
+    },
+    {
+      "id": "fern_02",
+      "name": "Fern 02",
+      "type": "model",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/fern_02",
+      "license": "CC0 1.0",
+      "authors": [
+        "Rob Tuytel",
+        "Rico Cilliers"
+      ],
+      "categories": [
+        "plants",
+        "nature",
+        "collection: smugglers_cove",
+        "collection: pine_forest"
+      ],
+      "resolution": "1K",
+      "sourcePolycount": 6232,
+      "role": "Damp woodland ferns",
+      "usageLocations": [
+        "Riverbanks",
+        "Bridge Piers",
+        "Shaded Alley Walls"
+      ],
+      "preview": "assets/previews/fern_02.png",
+      "file": "assets/models/fern_02.glb",
+      "fileSizeBytes": 1032332,
+      "compression": "EXT_meshopt_compression + KHR_mesh_quantization"
+    },
+    {
+      "id": "weed_plant_02",
+      "name": "Weed Plant 02",
+      "type": "model",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/weed_plant_02",
+      "license": "CC0 1.0",
+      "authors": [
+        "Rob Tuytel",
+        "Rico Cilliers"
+      ],
+      "categories": [
+        "nature",
+        "plants",
+        "ground cover",
+        "collection: the_shed"
+      ],
+      "resolution": "1K",
+      "sourcePolycount": 17062,
+      "role": "Cobblestone edge weeds & creepers",
+      "usageLocations": [
+        "Wall Bases",
+        "Alley Curbs",
+        "Stone Steps"
+      ],
+      "preview": "assets/previews/weed_plant_02.png",
+      "file": "assets/models/weed_plant_02.glb",
+      "fileSizeBytes": 1761564,
+      "compression": "EXT_meshopt_compression + KHR_mesh_quantization"
+    },
+    {
+      "id": "wooden_bucket_01",
+      "name": "Wooden Bucket 01",
+      "type": "model",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/wooden_bucket_01",
+      "license": "CC0 1.0",
+      "authors": [
+        "James Ray Cock"
+      ],
+      "categories": [
+        "props",
+        "containers",
+        "collection: smugglers_cove"
+      ],
+      "resolution": "1K",
+      "sourcePolycount": 5116,
+      "role": "Oak water bucket with iron bands",
+      "usageLocations": [
+        "Central Square Well",
+        "Tavern Entrance",
+        "Riverbank"
+      ],
+      "preview": "assets/previews/wooden_bucket_01.png",
+      "file": "assets/models/wooden_bucket_01.glb",
+      "fileSizeBytes": 2232312,
+      "compression": "EXT_meshopt_compression + KHR_mesh_quantization"
+    },
+    {
+      "id": "wooden_ladder",
+      "name": "Wooden Ladder",
+      "type": "model",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/wooden_ladder",
+      "license": "CC0 1.0",
+      "authors": [
+        "Miroslav Turura"
+      ],
+      "categories": [
+        "collection: project_lighthouse",
+        "tools",
+        "industrial"
+      ],
+      "resolution": "1K",
+      "sourcePolycount": 8492,
+      "role": "Weathered wooden ladder",
+      "usageLocations": [
+        "Alley Cottage Wall",
+        "Market Barn"
+      ],
+      "preview": "assets/previews/wooden_ladder.png",
+      "file": "assets/models/wooden_ladder.glb",
+      "fileSizeBytes": 2387728,
+      "compression": "EXT_meshopt_compression + KHR_mesh_quantization"
+    },
+    {
+      "id": "wooden_axe",
+      "name": "Wooden Axe",
+      "type": "model",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/wooden_axe",
+      "license": "CC0 1.0",
+      "authors": [
+        "Ulan Cabanilla"
+      ],
+      "categories": [
+        "props"
+      ],
+      "resolution": "1K",
+      "sourcePolycount": 3348,
+      "role": "Woodcutter iron-headed axe",
+      "usageLocations": [
+        "Tree Stump Woodpile",
+        "Tavern Fireplace"
+      ],
+      "preview": "assets/previews/wooden_axe.png",
+      "file": "assets/models/wooden_axe.glb",
+      "fileSizeBytes": 1974240,
+      "compression": "EXT_meshopt_compression + KHR_mesh_quantization"
+    },
+    {
+      "id": "rusted_spade_01",
+      "name": "Rusted Spade 01",
+      "type": "model",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/rusted_spade_01",
+      "license": "CC0 1.0",
+      "authors": [
+        "Blemonade"
+      ],
+      "categories": [
+        "tools",
+        "props",
+        "collection: the_shed"
+      ],
+      "resolution": "1K",
+      "sourcePolycount": 11436,
+      "role": "Weathered garden spade",
+      "usageLocations": [
+        "Alley Corner",
+        "Garden Planter"
+      ],
+      "preview": "assets/previews/rusted_spade_01.png",
+      "file": "assets/models/rusted_spade_01.glb",
+      "fileSizeBytes": 2178308,
+      "compression": "EXT_meshopt_compression + KHR_mesh_quantization"
+    },
+    {
+      "id": "wicker_basket_01",
+      "name": "Wicker Basket 01",
+      "type": "model",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/wicker_basket_01",
+      "license": "CC0 1.0",
+      "authors": [
+        "Kuutti Siitonen"
+      ],
+      "categories": [
+        "containers",
+        "decorative",
+        "collection: the_shed"
+      ],
+      "resolution": "1K",
+      "sourcePolycount": 22276,
+      "role": "Woven market produce basket",
+      "usageLocations": [
+        "Central Square Market Stalls",
+        "Tavern Pantry"
+      ],
+      "preview": "assets/previews/wicker_basket_01.png",
+      "file": "assets/models/wicker_basket_01.glb",
+      "fileSizeBytes": 2158380,
+      "compression": "EXT_meshopt_compression + KHR_mesh_quantization"
+    },
+    {
+      "id": "wine_bottles_01",
+      "name": "Wine Bottles 01",
+      "type": "model",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/wine_bottles_01",
+      "license": "CC0 1.0",
+      "authors": [
+        "Rico Cilliers",
+        "Jurita Burger"
+      ],
+      "categories": [
+        "props",
+        "containers",
+        "dishes"
+      ],
+      "resolution": "1K",
+      "sourcePolycount": 28848,
+      "role": "Dark glass tavern wine bottles",
+      "usageLocations": [
+        "Tavern Bar Counter",
+        "Tavern Tables"
+      ],
+      "preview": "assets/previews/wine_bottles_01.png",
+      "file": "assets/models/wine_bottles_01.glb",
+      "fileSizeBytes": 3269076,
+      "compression": "EXT_meshopt_compression + KHR_mesh_quantization"
+    },
+    {
+      "id": "brass_goblets",
+      "name": "Brass Goblets",
+      "type": "model",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/brass_goblets",
+      "license": "CC0 1.0",
+      "authors": [
+        "Tina"
+      ],
+      "categories": [
+        "props",
+        "dishes",
+        "decorative",
+        "containers"
+      ],
+      "resolution": "1K",
+      "sourcePolycount": 9600,
+      "role": "Medieval brass drinking goblets",
+      "usageLocations": [
+        "Tavern Tables"
+      ],
+      "preview": "assets/previews/brass_goblets.png",
+      "file": "assets/models/brass_goblets.glb",
+      "fileSizeBytes": 4545520,
+      "compression": "EXT_meshopt_compression + KHR_mesh_quantization"
+    },
+    {
+      "id": "street_lamp_01",
+      "name": "Street Lamp 01",
+      "type": "model",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/street_lamp_01",
+      "license": "CC0 1.0",
+      "authors": [
+        "Josh Dean"
+      ],
+      "categories": [
+        "lighting",
+        "industrial",
+        "collection: hidden_alley"
+      ],
+      "resolution": "2K",
+      "sourcePolycount": 30610,
+      "role": "Cast-iron European street lamppost",
+      "usageLocations": [
+        "Town Entrance",
+        "Central Square",
+        "Bridge Approaches",
+        "Overlook Path"
+      ],
+      "preview": "assets/previews/street_lamp_01.png",
+      "file": "assets/models/street_lamp_01.glb",
+      "fileSizeBytes": 5230492,
+      "compression": "EXT_meshopt_compression + KHR_mesh_quantization"
+    },
+    {
+      "id": "street_lamp_02",
+      "name": "Street Lamp 02",
+      "type": "model",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/street_lamp_02",
+      "license": "CC0 1.0",
+      "authors": [
+        "Josh Dean"
+      ],
+      "categories": [
+        "lighting",
+        "industrial",
+        "collection: hidden_alley"
+      ],
+      "resolution": "2K",
+      "sourcePolycount": 20338,
+      "role": "Wall-mounted wrought iron street lantern",
+      "usageLocations": [
+        "Narrow Alleys",
+        "Tavern Facade",
+        "Entrance Arch"
+      ],
+      "preview": "assets/previews/street_lamp_02.png",
+      "file": "assets/models/street_lamp_02.glb",
+      "fileSizeBytes": 4647764,
+      "compression": "EXT_meshopt_compression + KHR_mesh_quantization"
+    },
+    {
+      "id": "Lantern_01",
+      "name": "Lantern 01",
+      "type": "model",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/Lantern_01",
+      "license": "CC0 1.0",
+      "authors": [
+        "Rajil Jose Macatangay"
+      ],
+      "categories": [
+        "props",
+        "lighting"
+      ],
+      "resolution": "1K",
+      "sourcePolycount": 33902,
+      "role": "Hanging iron oil lantern",
+      "usageLocations": [
+        "Market Stalls",
+        "Stone Bridge",
+        "Tavern Porch"
+      ],
+      "preview": "assets/previews/Lantern_01.png",
+      "file": "assets/models/Lantern_01.glb",
+      "fileSizeBytes": 622748,
+      "compression": "EXT_meshopt_compression + KHR_mesh_quantization"
+    },
+    {
+      "id": "wooden_lantern_01",
+      "name": "Wooden Lantern 01",
+      "type": "model",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/wooden_lantern_01",
+      "license": "CC0 1.0",
+      "authors": [
+        "James Ray Cock"
+      ],
+      "categories": [
+        "props",
+        "lighting",
+        "collection: smugglers_cove"
+      ],
+      "resolution": "1K",
+      "sourcePolycount": 8321,
+      "role": "Rustic wooden candle lantern",
+      "usageLocations": [
+        "Tavern Tables",
+        "Cottage Doorsteps",
+        "Overlook Bench"
+      ],
+      "preview": "assets/previews/wooden_lantern_01.png",
+      "file": "assets/models/wooden_lantern_01.glb",
+      "fileSizeBytes": 3595660,
+      "compression": "EXT_meshopt_compression + KHR_mesh_quantization"
+    },
+    {
+      "id": "lantern_chandelier_01",
+      "name": "Lantern Chandelier 01",
+      "type": "model",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/lantern_chandelier_01",
+      "license": "CC0 1.0",
+      "authors": [
+        "Kirill Sannikov"
+      ],
+      "categories": [
+        "lighting"
+      ],
+      "resolution": "2K",
+      "sourcePolycount": 5971,
+      "role": "Medieval wrought-iron chandelier",
+      "usageLocations": [
+        "Tavern Interior Ceiling"
+      ],
+      "preview": "assets/previews/lantern_chandelier_01.png",
+      "file": "assets/models/lantern_chandelier_01.glb",
+      "fileSizeBytes": 4069660,
+      "compression": "EXT_meshopt_compression + KHR_mesh_quantization"
+    },
+    {
+      "id": "large_castle_door",
+      "name": "Large Castle Door",
+      "type": "model",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/large_castle_door",
+      "license": "CC0 1.0",
+      "authors": [
+        "Tina"
+      ],
+      "categories": [
+        "structures",
+        "buildings",
+        "collection: hidden_alley"
+      ],
+      "resolution": "2K",
+      "sourcePolycount": 12640,
+      "role": "Heavy iron-studded arched timber doors",
+      "usageLocations": [
+        "Town Entrance Gate",
+        "Tavern Entry",
+        "Guildhall"
+      ],
+      "preview": "assets/previews/large_castle_door.png",
+      "file": "assets/models/large_castle_door.glb",
+      "fileSizeBytes": 11247200,
+      "compression": "EXT_meshopt_compression + KHR_mesh_quantization"
+    },
+    {
+      "id": "stone_fire_pit",
+      "name": "Stone Fire Pit",
+      "type": "model",
+      "source": "Poly Haven",
+      "url": "https://polyhaven.com/a/stone_fire_pit",
+      "license": "CC0 1.0",
+      "authors": [
+        "Sebastian Platen"
+      ],
+      "categories": [
+        "structures",
+        "buildings",
+        "furniture",
+        "collection: the_shed"
+      ],
+      "resolution": "1K",
+      "sourcePolycount": 3887,
+      "role": "Rough stone hearth & fire ring",
+      "usageLocations": [
+        "Hillside Overlook",
+        "Village Outskirts Camp"
+      ],
+      "preview": "assets/previews/stone_fire_pit.png",
+      "file": "assets/models/stone_fire_pit.glb",
+      "fileSizeBytes": 2487388,
+      "compression": "EXT_meshopt_compression + KHR_mesh_quantization"
+    }
+  ],
+  "totalAssetsSizeMB": 345.62
+}

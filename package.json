@@ -1,0 +1,28 @@
+{
+  "name": "after-the-rain-village",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "After the Rain — Photorealistic First-Person Medieval European Mountain Village powered by Poly Haven CC0 assets",
+  "scripts": {
+    "dev": "vite --port 5173",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173",
+    "assets:catalog": "node scripts/fetch-catalog.mjs",
+    "assets:download": "node scripts/download-assets.mjs",
+    "assets:verify": "node scripts/verify-assets.mjs",
+    "setup": "npm run assets:catalog && npm run assets:download && npm run assets:verify"
+  },
+  "dependencies": {
+    "three": "^0.172.0"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "^4.0.10",
+    "@gltf-transform/extensions": "^4.0.10",
+    "@gltf-transform/functions": "^4.0.10",
+    "@types/three": "^0.172.0",
+    "meshoptimizer": "^0.21.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.6"
+  }
+}

@@ -1,0 +1,22 @@
+# Dependencies & build output
+node_modules/
+dist/
+
+# Downloaded & cached Poly Haven assets (reproducible via `npm run setup`)
+public/assets/
+scripts/cache/
+
+# Local captures, benchmark logs & exported videos
+screenshots/
+*.mp4
+*.mov
+*.webm
+
+# OS, editor & local environment files
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.log
+.vscode/
+.idea/

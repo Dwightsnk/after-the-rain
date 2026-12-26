@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>After the Rain — 雨后小镇</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <canvas id="scene-canvas"></canvas>
+
+    <!-- Minimalist Loading Screen -->
+    <div id="loading-overlay">
+      <div class="loading-inner">
+        <div class="title-eyebrow">POLY HAVEN REAL-TIME PBR SHOWCASE</div>
+        <h1 class="main-title">After the Rain</h1>
+        <div class="sub-title">雨后小镇</div>
+        <div class="progress-track">
+          <div id="loading-bar"></div>
+        </div>
+        <div id="loading-status">正在初始化三维场景...</div>
+        <div class="loading-credit">
+          3D assets from Poly Haven (CC0) · WebGL2 · Three.js
+        </div>
+      </div>
+    </div>
+
+    <!-- Minimalist Title / Pause Entry Overlay (transparent over live hero vista) -->
+    <div id="entry-overlay" class="hidden">
+      <div class="entry-vignette"></div>
+      <div class="entry-content">
+        <div class="title-eyebrow">AFTER THE RAIN</div>
+        <h1 class="entry-title">雨后小镇</h1>
+        <p class="entry-desc">
+          雨歇黄昏，湿润的石板路映出微弱的晚霞，窗灯在山谷薄雾中渐次亮起。
+        </p>
+        <div class="entry-actions">
+          <button id="btn-enter" class="btn-primary">进入小镇漫步</button>
+          <button id="btn-assets" class="btn-ghost">素材查看器</button>
+        </div>
+        <div class="entry-hints">
+          <span><b>WASD</b> 移动</span>
+          <span><b>Shift</b> 奔跑</span>
+          <span><b>Space</b> 跳跃</span>
+          <span><b>Ctrl</b> 蹲下</span>
+          <span><b>E</b> 交互</span>
+          <span><b>F</b> 手电筒</span>
+          <span><b>P</b> 摄影模式</span>
+          <span><b>1–0</b> 素材对比</span>
+          <span><b>F3</b> 调试 / 画质</span>
+          <span><b>H</b> 隐藏界面</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Subtle In-Game HUD -->
+    <div id="hud-root" class="hidden">
+      <div id="crosshair"></div>
+
+      <div id="zone-banner"></div>
+
+      <div id="interact-prompt" class="hidden">
+        <kbd>E</kbd> <span id="interact-text">交互</span>
+      </div>
+
+      <div id="mode-toast" class="hidden"></div>
+
+      <div id="photo-hint" class="hidden">
+        摄影模式 · WASD 飞行 · Q/E 升降 · 滚轮调焦 · P 退出 · H 隐藏提示
+      </div>
+
+      <div id="corner-hint">
+        ESC 菜单 · 1–0 素材对比 · F3 调试 · P 摄影 · H 隐藏
+      </div>
+    </div>
+
+    <!-- F3 Compact Performance & Debug Panel -->
+    <div id="debug-panel" class="hidden">
+      <div class="debug-header">
+        <span>AFTER THE RAIN · F3 调试面板</span>
+        <span id="dbg-fps-badge">-- FPS</span>
+      </div>
+      <div class="debug-grid">
+        <div>帧耗时</div><div id="dbg-frametime">-- ms</div>
+        <div>Draw Calls</div><div id="dbg-calls">--</div>
+        <div>三角形</div><div id="dbg-tris">--</div>
+        <div>几何体 / 纹理</div><div id="dbg-mem">--</div>
+        <div>位置</div><div id="dbg-pos">--</div>
+        <div>区域 / 地面</div><div id="dbg-zone">--</div>
+        <div>当前对比模式</div><div id="dbg-mode">1 · 完整写实场景</div>
+        <div>时间 / 地面</div><div id="dbg-env">黄昏 · 潮湿</div>
+      </div>
+      <div class="debug-controls">
+        <label class="dbg-row">
+          <span>画质档位</span>
+          <select id="sel-quality">
+            <option value="low">低 (Low)</option>
+            <option value="medium">中 (Medium)</option>
+            <option value="high" selected>高 (High · 默认)</option>
+            <option value="ultra">极高 (Ultra)</option>
+          </select>
+        </label>
+        <label class="dbg-row dbg-check">
+          <span>镜头晃动 (Head Bob)</span>
+          <input id="chk-headbob" type="checkbox" checked />
+        </label>
+        <div class="dbg-row">
+          <span>快速视角</span>
+          <div class="dbg-bookmarks">
+            <button data-tp="entrance">入口</button>
+            <button data-tp="square">广场</button>
+            <button data-tp="alley">街巷</button>
+            <button data-tp="bridge">石桥</button>
+            <button data-tp="tavern">酒馆</button>
+            <button data-tp="overlook">观景台</button>
+          </div>
+        </div>
+        <div class="dbg-row">
+          <span>工具</span>
+          <button id="btn-open-assets-dbg" class="dbg-btn">打开素材查看器 (M)</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Asset Viewer Modal (素材查看器) -->
+    <div id="asset-modal" class="hidden">
+      <div class="asset-modal-backdrop"></div>
+      <div class="asset-modal-dialog">
+        <div class="asset-modal-header">
+          <div>
+            <h2>Poly Haven 素材查看器</h2>
+            <div id="asset-modal-summary" class="asset-summary">加载中...</div>
+          </div>
+          <div class="asset-tabs">
+            <button class="tab-btn active" data-tab="all">全部</button>
+            <button class="tab-btn" data-tab="hdri">HDRI</button>
+            <button class="tab-btn" data-tab="texture">PBR 材质</button>
+            <button class="tab-btn" data-tab="model">3D 模型</button>
+            <button id="btn-close-assets" class="btn-close">✕</button>
+          </div>
+        </div>
+        <div id="asset-grid" class="asset-grid"></div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
